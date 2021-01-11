@@ -31,10 +31,7 @@
 * List page displays videos and options to remove from the list
 * Adequately rendered
 
-### 7. Bonus: Comments
-* User can comment on videos and read other comments left by users
-
-### 8. Bonus: Profile
+### 7. Bonus: Profile
 * When Logged in Users have different profiles based on subscription
 * User can rename and change profile icons
 * Age restrictive profile available
