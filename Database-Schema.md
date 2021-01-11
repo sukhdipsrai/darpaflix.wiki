@@ -8,7 +8,7 @@
 | `password_digest` | string | not null |
 | `session_token ` | string | not null |
 
-## "tv_shows'
+## `tv_shows`
 |column name   |  data type | details  |
 |---|---|---|
 | `show_id ` | integer| not null |
@@ -19,7 +19,7 @@
 | `cast `| string | not null |
 | `director `| string | not null |
  
-## 'tv_show_season'
+## `tv_show_season`
 |column name   |  data type | details  |
 |---|---|---|
 | `show_id `| integer | foreign key |
