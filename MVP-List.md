@@ -29,7 +29,6 @@
 * Search matches title, cast, genre
 * Uses Regex to match search against database for movies the user profile is allowed to watch
 * Interact with an external API when user's search matches nothing to provide close result based on genre, cast, director. API results can be used to display movies within database, or display not matches.
-* 
 
 ### 6. MyList (CRUD) ( 2 days )
 * User add watchable to their list of watchable media.
@@ -42,5 +41,6 @@
 
 ### 7. Bonus: Profile ( 2 day )
 * When Logged in Users have different profiles based on subscription
-* User can rename and change profile icons
+* User can rename and change profile icons, these changes persist.
 * Age restrictive profile available
+* User selected profile persists until user logs out or changes profiles.
