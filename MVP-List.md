@@ -40,7 +40,7 @@
 * List page displays videos and options to remove from the list
 * Adequately rendered to match the same style as the rest of the website
 
-### 7. Bonus: Profile ( 1 day )
+### 7. Bonus: Profile ( 2 day )
 * When Logged in Users have different profiles based on subscription
 * User can rename and change profile icons
 * Age restrictive profile available
