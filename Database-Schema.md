@@ -8,6 +8,15 @@
 | `password_digest` | string | not null |
 | `session_token ` | string | not null |
 
+## `profiles`
+
+|column name   |  data type | details  |
+|---|---|---|
+| `profile_id `| integer | primary key, not null |
+| `user_id` | integer | not null, foriegn_key, unique |
+| `name` | string | not null |
+| `image_id` | integer | not null |
+
 ## `tv_shows`
 |column name   |  data type | details  |
 |---|---|---|
