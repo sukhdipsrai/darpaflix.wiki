@@ -16,20 +16,20 @@
 |  `year ` |
 | `genere` |
 | `rating ` |
-| cast |
-| director |
+| `cast `|
+| `director `|
  
 ## 'tv_show_season'
 |column name   |  data type | details  |
 |---|---|---|
-| show_id | integer | foreign key |
-| episode_id | integer | unique, not null |
-| season_id | integer | unique, not null |
-| tv_show_id | integer | primary key, composite {show_id, season_id, episode_id}
-| genre | string | not null |
-| rating |
-| cast |
-| director |
+| `show_id `| integer | foreign key |
+| `episode_id `| integer | unique, not null |
+| `season_id `| integer | unique, not null |
+| `tv_show_id `| integer | primary key, composite {show_id, season_id, episode_id}
+| `genre `| string | not null |
+| `rating `|
+| `cast `|
+| `director `|
 
 ## 'movies'
 |column name   |  data type | details  |
@@ -39,7 +39,7 @@
 |  `year ` |
 | `genere` |
 | `rating ` |
-| cast |
-| director |
-| stream_url |
-| timestamp |
+| `cast `|
+| `director `|
+| `stream_url `|
+| `timestamp `|
