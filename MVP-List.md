@@ -1,12 +1,12 @@
-### 1. Account Creation ( 2 days )
+### 1 . Hosting on Heroku (1/19)
+
+### 2. Account Creation ( 2 days )
 * Landing page, before log in is adequately rendered.
 * Users can sign up, sign in, and log out
 * Authentication and Signing Up is required to access all site content
 * Account creation has different types
 * User then can stay signed in to their account and profile
 * Users can demo all these features
-
-### 2. Hosting on Heroku (initial day)
 
 ### 3. Production README ( 0.5 days )
 
