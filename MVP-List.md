@@ -32,5 +32,9 @@
 * Adequately rendered
 
 ### Bonus: Comments
+* User can comment on videos and read other comments left by users
 
 ### Bonus: Profile
+* When Logged in Users have different profiles based on subscription
+* User can rename and change profile icons
+* Age restrictive profile available
