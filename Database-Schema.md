@@ -31,7 +31,7 @@
 | `cast `| string | not null |
 | `director `| string | not null |
 
-## 'movies'
+## `movies`
 |column name   |  data type | details  |
 |---|---|---|
 | movie_id | integer | primary key, not null |
