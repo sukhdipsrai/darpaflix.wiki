@@ -50,5 +50,4 @@
 | `rating ` | string | not null |
 | `cast `| string | not null |
 | `director `| string | not null 
-| `stream_url `| string | not null |
 | `timestamp `| string | not null |
