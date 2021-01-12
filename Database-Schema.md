@@ -37,7 +37,7 @@
 | `show_id `| integer | foreign key |
 | `episode_id `| integer | unique, not null |
 | `season_id `| integer | unique, not null |
-| `tv_show_id `| integer | primary key, composite {show_id, season_id, episode_id}
+| `tv_show_id `| integer | primary key, not null}
 | `genre `| string | not null |
 | `rating ` | string | not null |
 | `cast `| string | not null |
