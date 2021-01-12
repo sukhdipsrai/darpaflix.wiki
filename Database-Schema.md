@@ -26,9 +26,7 @@
 | `title` | string | not null |
 |  `year ` | integer | not null |
 | `genre` | string | not null |
-| `rating ` | string | not null |
-| `cast `| string | not null |
-| `director `| string | not null |
+| `name` | string | not null |
  | `timestamp `| string | not null |
 
 ## `tv_show_episode`
