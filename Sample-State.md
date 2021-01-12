@@ -1,13 +1,13 @@
 ```
 {
-   entities : {
-       users :{
-             1 :{
+   entities: {
+       users: {
+             1: {
                 email: "johndoe@darpaflix.com",
              }
         },
-         profiles :{
-             1 :{
+         profiles: {
+             1: {
                  name: 'Jack',
                  image_id: 5
              },
