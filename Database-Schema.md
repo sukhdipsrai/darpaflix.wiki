@@ -7,6 +7,7 @@
 | `subscription ` | integer | not null |
 | `password_digest` | string | not null |
 | `session_token ` | string | not null |
+| `timestamp `| string | not null |
 
 ## `profiles`
 
@@ -16,6 +17,7 @@
 | `user_id` | integer | not null, foriegn_key, unique |
 | `name` | string | not null |
 | `image_id` | integer | not null |
+| `timestamp `| string | not null |
 
 ## `tv_shows`
 |column name   |  data type | details  |
@@ -27,7 +29,8 @@
 | `rating ` | string | not null |
 | `cast `| string | not null |
 | `director `| string | not null |
- 
+ | `timestamp `| string | not null |
+
 ## `tv_show_season`
 |column name   |  data type | details  |
 |---|---|---|
@@ -39,6 +42,7 @@
 | `rating ` | string | not null |
 | `cast `| string | not null |
 | `director `| string | not null |
+| `timestamp `| string | not null |
 
 ## `movies`
 |column name   |  data type | details  |
