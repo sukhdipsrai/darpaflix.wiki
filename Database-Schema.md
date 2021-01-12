@@ -31,7 +31,7 @@
 | `director `| string | not null |
  | `timestamp `| string | not null |
 
-## `tv_show_season`
+## `tv_show_episode`
 |column name   |  data type | details  |
 |---|---|---|
 | `show_id `| integer | foreign key |
