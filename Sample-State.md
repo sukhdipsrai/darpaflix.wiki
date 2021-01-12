@@ -80,7 +80,7 @@
            modal: true/false
 
       },
-       erros: {
+       errors: {
            login: ["Session Time Out/ Failed Authentication"],
            search: ["No Results Found"]
 
