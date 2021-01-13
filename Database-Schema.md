@@ -47,7 +47,7 @@
 |---|---|---|
 | movie_id | integer | primary key, not null |
 | `title` | string | not null |
-|  `year ` | string | noy null |
+|  `year ` | string | not null |
 | `genre` | string | not null |
 | `rating ` | string | not null |
 | `cast `| string | not null |
