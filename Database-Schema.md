@@ -17,6 +17,7 @@
 | `user_id` | integer | not null, foriegn_key, unique |
 | `name` | string | not null |
 | `image_id` | integer | not null |
+| `like_list' | string | not null |
 | `timestamp `| string | not null |
 
 ## `tv_shows`
