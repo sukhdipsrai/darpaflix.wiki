@@ -9,15 +9,20 @@
          profiles: {
              1: {
                  name: 'Jack',
-                 image_id: 5
+                 imageId: 5,
+                 likeList: "1,3"
              },
              2: {
                 name: "Fred",
-                image_id: 3
+                imageId: 3,
+                likeList: ""
+
              },
              3: {
                 name: "Polar Bear",
-                image_id: 5
+                imageId: 5,
+                likeList: "1,2"
+
              }
 
         },
