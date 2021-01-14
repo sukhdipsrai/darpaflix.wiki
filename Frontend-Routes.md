@@ -40,6 +40,8 @@
 * `/home/myList/:movieId`
   * `getListMedia'
       * 'GetMovieItem'
+* `/search'
+  * `searchMedia'
 
 
 
