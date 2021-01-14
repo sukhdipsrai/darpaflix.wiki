@@ -41,7 +41,7 @@
   * `getListMedia'
       * 'GetMovieItem'
 * `/search`
-  * ``searchMedia'`
+  * `searchMedia`
 
 
 
