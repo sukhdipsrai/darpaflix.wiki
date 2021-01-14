@@ -11,35 +11,35 @@
   * `GetMedia`
 
 * `/home/movies`
-  * 'GetMovies'
+  * `GetMovies`
 
 * `/home/tvShows`
-  * 'GetTvShows'
+  * `GetTvShows`
 
 * `/home/myList`
-  * `getListMedia'
+  * `getListMedia`
 
 * `/home/:tvId`
   * `GetMedia`
-      * 'GetTvShowItem'
+      * `GetTvShowItem`
 
 * `/home/:movieId`
   * `GetMedia`
-      * 'GetMovieItem'
+      * `GetMovieItem`
 
 * `/home/movies/:movieId`
-  * 'GetMovieItem'
+  * `GetMovieItem`
 
 * `/home/tvShows/:tvId`
-  * 'GetTvShowItem'
+  * `GetTvShowItem`
 
 * `/home/myList/:tvId`
-  * `getListMedia'
-      * 'GetTvShowItem'
+  * `getListMedia`
+      * `GetTvShowItem`
 
 * `/home/myList/:movieId`
-  * `getListMedia'
-      * 'GetMovieItem'
+  * `getListMedia`
+      * `GetMovieItem`
 * `/search`
   * `searchMedia`
 
